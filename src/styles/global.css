@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-dark-bg text-gray-100;
+  }
+
+  input, textarea, select {
+    @apply bg-dark-card border border-dark-border text-gray-100;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-dark-card border border-dark-border rounded-lg p-6;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-200 hover:border-neon-purple/50 hover:shadow-lg hover:shadow-neon-purple/20;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-neon-purple text-white rounded-lg font-semibold transition-all duration-200 hover:bg-neon-purple/80;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-dark-card border border-dark-border text-gray-100 rounded-lg font-semibold transition-all duration-200 hover:border-neon-purple/50;
+  }
+
+  .text-gain {
+    @apply text-neon-green;
+  }
+
+  .text-loss {
+    @apply text-red-500;
+  }
+
+  .glow-text {
+    @apply text-neon-purple drop-shadow-lg drop-shadow-neon-purple;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a23;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a855f7;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9333ea;
+}
